@@ -1,0 +1,60 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "titulo": "Crime e Castigo",
+      "autor": "Fyodor Dostoevsky",
+      "preco": 39.90,
+      "imagem": "https://m.media-amazon.com/images/I/81eB+7+CkUL.jpg"
+    },
+    {
+      "id": 2,
+      "titulo": "Os Irmãos Karamázov",
+      "autor": "Fyodor Dostoevsky",
+      "preco": 49.90,
+      "imagem": "https://m.media-amazon.com/images/I/81K9JYJHkUL.jpg"
+    },
+    {
+      "id": 3,
+      "titulo": "Assim Falou Zaratustra",
+      "autor": "Friedrich Nietzsche",
+      "preco": 34.90,
+      "imagem": "https://m.media-amazon.com/images/I/71y6G5FZQ8L.jpg"
+    },
+    {
+      "id": 4,
+      "titulo": "Além do Bem e do Mal",
+      "autor": "Friedrich Nietzsche",
+      "preco": 32.90,
+      "imagem": "https://m.media-amazon.com/images/I/71uJpV7N9KL.jpg"
+    },
+    {
+      "id": 5,
+      "titulo": "A Metamorfose",
+      "autor": "Franz Kafka",
+      "preco": 29.90,
+      "imagem": "https://m.media-amazon.com/images/I/71S9bH4T9rL.jpg"
+    },
+    {
+      "id": 6,
+      "titulo": "O Processo",
+      "autor": "Franz Kafka",
+      "preco": 35.90,
+      "imagem": "https://m.media-amazon.com/images/I/71c4zC5D6BL.jpg"
+    },
+    {
+      "id": 7,
+      "titulo": "Notas do Subsolo",
+      "autor": "Fyodor Dostoevsky",
+      "preco": 27.90,
+      "imagem": "https://m.media-amazon.com/images/I/81oZ9rYJpCL.jpg"
+    },
+    {
+      "id": 8,
+      "titulo": "Humano, Demasiado Humano",
+      "autor": "Friedrich Nietzsche",
+      "preco": 31.90,
+      "imagem": "https://m.media-amazon.com/images/I/71s1LR7pHkL.jpg"
+    }
+  ]
+}
